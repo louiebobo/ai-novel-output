@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*_raw.txt
+*_draft.txt
+nove_state.json
+context/
